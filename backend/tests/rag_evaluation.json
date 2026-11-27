@@ -1,0 +1,27 @@
+{
+  "description": "Offline retrieval/citation evaluation fixtures; expected source pages should be populated from the selected sample notes before running a live-provider evaluation.",
+  "cases": [
+    {"question": "What is supervised learning?", "expected_page": 1},
+    {"question": "What is unsupervised learning?", "expected_page": 1},
+    {"question": "What is reinforcement learning?", "expected_page": 1},
+    {"question": "What is a labeled dataset?", "expected_page": 1},
+    {"question": "What is a feature?", "expected_page": 1},
+    {"question": "What is a target variable?", "expected_page": 1},
+    {"question": "What is classification?", "expected_page": 1},
+    {"question": "What is regression?", "expected_page": 1},
+    {"question": "What is clustering?", "expected_page": 1},
+    {"question": "What is a training set?", "expected_page": 1},
+    {"question": "What is a test set?", "expected_page": 1},
+    {"question": "What is overfitting?", "expected_page": 1},
+    {"question": "What is underfitting?", "expected_page": 1},
+    {"question": "What is a model?", "expected_page": 1},
+    {"question": "What is an algorithm?", "expected_page": 1},
+    {"question": "What is accuracy?", "expected_page": 1},
+    {"question": "What is a loss function?", "expected_page": 1},
+    {"question": "What is gradient descent?", "expected_page": 1},
+    {"question": "What is a prediction?", "expected_page": 1},
+    {"question": "What is an example of a learning task?", "expected_page": 1},
+    {"question": "Which source describes lunar mining?", "expected_page": null},
+    {"question": "What is the capital of France?", "expected_page": null}
+  ]
+}
